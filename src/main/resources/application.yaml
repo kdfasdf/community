@@ -1,0 +1,11 @@
+spring:
+  profiles:
+    active: dev
+  info:
+    app:
+      name: Discodeit
+      version: 1.7.0
+    java:
+      version: 17
+  boot:
+    version: 3.5.0
